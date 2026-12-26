@@ -25,7 +25,7 @@ PavingCycle is a digital platform designed to encourage plastic waste recycling 
 - Prototyping
 
 ## Design Preview
-![PavingCycle Preview](assets/PreviewPavingCycle.png)
+![PavingCyclePreview](assets/Preview Paving Cycle.png)
 
 ## Figma Prototype
 [View PavingCycle Design](https://www.figma.com/design/HRPFjLU1QmHlqdXeQTdrNP/PavingCycle?t=15FPRkJhMoUJKKhy-1)
